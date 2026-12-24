@@ -151,8 +151,8 @@ MonoBehaviour:
   PuzzleList:
   - {fileID: 11400000, guid: 26c02f09cefb1024999582dcc92a727d, type: 2}
   - {fileID: 11400000, guid: 43f4b718b449f4a41abe98ee5b52943c, type: 2}
-  - {fileID: 11400000, guid: cb5de36d240972a4b971508ba3d6026a, type: 2}
   - {fileID: 11400000, guid: 37b6b564553726d46a1faed8febfdbc4, type: 2}
+  - {fileID: 11400000, guid: cb5de36d240972a4b971508ba3d6026a, type: 2}
   - {fileID: 11400000, guid: ef6616226a9707443b32dae9601941f8, type: 2}
   - {fileID: 11400000, guid: 2790270fcc7b4be4c89158c4d6ceb0ed, type: 2}
   - {fileID: 11400000, guid: dc3a8cd2572c2d245955f41f1aade260, type: 2}
